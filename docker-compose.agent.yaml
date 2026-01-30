@@ -1,0 +1,9 @@
+services:
+  zabbix-agent:
+    image: zabbix/zabbix-agent2:ubuntu-7.4-latest
+    container_name: zabbix-agent
+    restart: unless-stopped
+    environment:
+      ZBX_HOSTNAME: "Zabbix server"
+      ZBX_SERVER_HOST: zabbix-server
+

@@ -8,3 +8,14 @@ Dockerfiles/*/rhel/secrets/*
 sources/*
 .*.orig
 .*.rej
+# Docker
+*.log
+*.pid
+*.sock
+**/data/
+**/db_data/
+**/tmp/
+
+# Env files
+*.env
+env_vars/
